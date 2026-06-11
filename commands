@@ -1,0 +1,26 @@
+# Store data
+SET name vasu
+
+# Retrieve data
+GET name
+
+# Update data
+SET name vasu1
+
+# Retrieve updated data
+GET name
+
+# Store another key
+SET name1 faheem
+
+# Display all keys
+KEYS *
+
+# Delete data
+DEL name1
+
+# Verify deletion
+GET name1
+
+# Display keys again
+KEYS *
